@@ -1,0 +1,34 @@
+{
+  "asset_overrides": {
+    "rbxasset://textures/ui/LoadingScreen/LoadingSmile.png": "rodingsad.png",
+    "rbxasset://textures/ui/LoadingScreen/LoadingBackground.png": "rodingcat.jpg",
+    "rbxasset://textures/ui/LoadingScreen/TipsIcon.png": "mycharacter.png",
+    "rbxasset://fonts/families/Tips.json": "mytips.json",
+    "rbxasset://sounds/action_falling.mp3": "tekken.mp3",
+    "rbxasset://fonts/families/SourceSansPro.json": "myfont.ttf",
+    "rbxasset://fonts/families/Arial.json": "myfont.ttf",
+    "rbxasset://fonts/families/BuilderSans.json": "myfont.ttf",
+    "rbxasset://fonts/families/GothamSSm.json": "myfont.ttf",
+    "rbxasset://fonts/families/HighwayGothic.json": "myfont.ttf",
+    "rbxasset://fonts/families/Inconsolata.json": "myfont.ttf",
+    "rbxasset://fonts/families/LuckiestGuy.json": "myfont.ttf",
+    "rbxasset://fonts/families/Oswald.json": "myfont.ttf",
+    "rbxasset://fonts/families/RobloxDefault.json": "myfont.ttf",
+    "rbxasset://fonts/families/SansSerif.json": "myfont.ttf",
+    "rbxasset://fonts/families/Sarpanch.json": "myfont.ttf",
+    "rbxasset://fonts/families/SpecialElite.json": "myfont.ttf",
+    "rbxasset://fonts/families/Ubuntu.json": "myfont.ttf",
+    
+    "rbxasset://sounds/action_slide.mp3": "Sliding.mp3",
+    "rbxasset://sounds/action_double_jump.mp3": "doublejump.mp3",
+    "rbxasset://sounds/action_headshot.mp3": "headshot.mp3",
+    "rbxasset://sounds/music_sudden_death.mp3": "match_point.mp3",
+    "rbxasset://sounds/music_match_point.mp3": "match_point.mp3"
+  },
+  "_comment": {
+    "Sliding.mp3": "마인크래프트 슬라이딩 소리",
+    "doublejump.mp3": "마리오 낫 대쉬 소리",
+    "headshot.mp3": "오버워치 헤드샷 킬 소리",
+    "match_point.mp3": "팩맨 뜨뜨뜨뜨 매치포인트 및 급사 브금"
+  }
+}
